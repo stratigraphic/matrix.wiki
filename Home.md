@@ -4,7 +4,7 @@ Welcome to the matrix wiki!
 
 This project will investigate how digital data from archaeological excavations can be made more useful and beneficial to a range of users and audiences. It will produce a plan and methods to get such data more consistently recorded, analysed, disseminated and archived in a way that is Findable, Accessible, Interoperable and Re-useable ([FAIR](https://www.force11.org/group/fairgroup/fairprinciples)).
 
-## Phaser - prototype Grouping and Phasing software tool ![Phaser logo](<img src="https://github.com/stratigraphic/matrix/blob/gh-pages/images/phaser-spacedout-logo.png" alt="drawing" width="200"/> )
+## Phaser - prototype Grouping and Phasing software tool <img src="https://github.com/stratigraphic/matrix/blob/gh-pages/images/phaser-spacedout-logo.png" alt="Phaser logo" width="200"/> )
 The Prototype _**is not intended currently to be a fully functioning**_ Matrix recording and Stratigraphic Phasing analysis and archiving tool.  It would need more development and administrative support work to make it available for widespread use e.g. as Open and FAIR software through an online tool with suitable registration for an archaeological community of users, e.g. more like the OASIS system, for instance.
 
 The Prototype _**is designed to enable demonstration**_ and an overview of what we have developed so far in the Matrix project and particularly to elicit feedback from the archaeological community on what such an online tool might need to do to encourage archaeologists involved in Post-excavation analysis want to use it – and support it’s improvement and sustainability through its development life-cycle.
