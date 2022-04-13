@@ -9,9 +9,9 @@ The Prototype _**is not intended currently to be a fully functioning**_ Matrix r
 
 The Prototype _**is designed to enable demonstration**_ and an overview of what we have developed so far in the Matrix project and particularly to elicit feedback from the archaeological community on what such an online tool might need to do to encourage archaeologists involved in Post-excavation analysis want to use it – and support it’s improvement and sustainability through its development life-cycle.
 
-Please note that in the current prototype stage _**it is not recommended to try loading a CSV file with more than around 500 individual context records**_. Depending upon feedback on this initial development, the software could be further developed to enable larger numbers of records, but this would require more time spent in the second half of the Matrix project on testing and resolving scaleability issues. 
+Please note that in the current prototype stage _**it is not recommended to try loading a CSV file with more than around 500 individual context records**_. Depending upon feedback on this initial development, the software could be further developed to enable larger numbers of records, but this would require more time spent in the second half of the Matrix project on testing and resolving scalability issues. 
 
-The prototype is currently available from the following web link: [https://cbinding.github.io/tmp123/](https://cbinding.github.io/tmp123/)
+The prototype is currently available from the following web link: [https://stratigraphic.github.io/phaser-app/](https://stratigraphic.github.io/phaser-app/)
 
 An example test data set is available also here: [https://raw.githubusercontent.com/stratigraphic/matrix/main/CTD2021-Test-Data/CTD2021-phaser-20210504114322-with-Dating-test-data.json](https://raw.githubusercontent.com/stratigraphic/matrix/main/CTD2021-Test-Data/CTD2021-phaser-20210504114322-with-Dating-test-data.json) 
 
